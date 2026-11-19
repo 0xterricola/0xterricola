@@ -1,22 +1,44 @@
 # 0xterricola
 
-I like building things around systems, hardware, cryptography, and decentralized infrastructure.
+I build software around systems, hardware, cryptography, Ethereum, and decentralized infrastructure.
 
-I love learning, building, and contributing wherever I can be useful. A lot of my work starts with curiosity: finding an interesting system, understanding how it works, identifying something I can improve or build, and learning more through the process. I'm especially drawn to spaces where there is still a lot to discover, experiment with, and contribute to over time.
+A lot of my work starts with curiosity: understanding how something works, exploring its limitations, building experiments, and contributing what I learn back to open-source projects.
 
-## Current work
+## Featured research
 
-I’m currently exploring and building around:
+### [kohaku-key](https://github.com/0xterricola/kohaku-key)
 
-- OpenPGP and hardware-backed identity/signing
-- Keycard Shell integrations and QR signing protocols
-- self-custodial wallets and wallet SDKs
-- Logos ecosystem tooling, nodes, and observability
-- decentralized infrastructure and privacy-oriented systems
-- embedded and systems software
-- developer tooling and protocol experiments
+Independent research into hardware-backed Ethereum privacy protocols, cryptographic operations, and secure-element integration.
 
-Many of these projects are experimental and under active development.
+**[RAILGUN](https://github.com/0xterricola/kohaku-key/tree/main/RAILGUN)**
+
+Exploring BabyJubJub, BN254, Poseidon, and hardware-assisted cryptography on JavaCard secure elements.
+
+- Native BabyJubJub scalar multiplication demonstrated on physical JCOP3 hardware.
+- PACE-GM point addition verified against 10/10 public vectors.
+- Published experimental JavaCard applets, CAPs, benchmarks, and verification tools.
+- Investigating JCOP4/4.5 compatibility and performance.
+
+**[Privacy Pools V1](https://github.com/0xterricola/kohaku-key/tree/main/privacy-pools-v1)**
+
+Research covering hardware-backed credential derivation, deterministic recovery, Keycard Shell QR integration, and Sepolia demonstrations.
+
+The experiments also document security limitations of hardware-wallet integration with zero-knowledge proving.
+
+Both tracks are experimental research, not official protocol releases or audited wallet implementations.
+
+## Open-source contributions
+
+Research findings have led to contributions across the Ethereum and Keycard ecosystems:
+
+- [Ethereum Kohaku #382](https://github.com/ethereum/kohaku/pull/382) — Privacy Pools V1 sparse deposits and explicit indices.
+- [Kohaku CLI #67](https://github.com/kassandraoftroy/kohaku-cli/pull/67), [#68](https://github.com/kassandraoftroy/kohaku-cli/pull/68), [#69](https://github.com/kassandraoftroy/kohaku-cli/pull/69) — External signing, Keycard integration, and EIP-7702 UserOperations.
+- [Keycard Go #20](https://github.com/keycard-tech/keycard-go/pull/20) — Merged legacy ECDSA signature-buffer fix.
+- [Keycard Shell #234](https://github.com/keycard-tech/keycard-shell/pull/234) — Experimental Privacy Pools hardware integration, closed following security-boundary review.
+
+## Other interests
+
+OpenPGP and hardware-backed identity, embedded Linux, wallet SDKs, Logos ecosystem infrastructure, developer tooling, and privacy-preserving systems.
 
 ## Engineering principles
 
@@ -28,19 +50,17 @@ I generally favor software that advances:
 - **Security**
 - **Self-custody and user sovereignty**
 
-These principles are influenced by the Ethereum Foundation's **CROPS** framework — Censorship Resistance, Open Source, Privacy, and Security — and applied independently across my own work.
+These principles are influenced by the Ethereum Foundation's **CROPS** framework and applied independently across my work.
 
 ## Security & development disclosures
 
-Security-sensitive software deserves explicit assumptions and limitations.
-
-My account-wide policies and disclosures are maintained in [`0xterricola/.github`](https://github.com/0xterricola/.github):
+My account-wide policies are maintained in [0xterricola/.github](https://github.com/0xterricola/.github):
 
 - [Security Policy](https://github.com/0xterricola/.github/blob/main/SECURITY.md)
 - [Security Principles](https://github.com/0xterricola/.github/blob/main/SECURITY-PRINCIPLES.md)
 - [Privacy Principles](https://github.com/0xterricola/.github/blob/main/PRIVACY-PRINCIPLES.md)
 - [AI-Assisted Development](https://github.com/0xterricola/.github/blob/main/AI-ASSISTED-DEVELOPMENT.md)
 
-I use AI-assisted development extensively for implementation, debugging, research, testing, documentation, and review support. AI output is treated as input that still needs verification rather than as an independent security review or audit.
+I use AI-assisted development extensively for implementation, research, testing, debugging, and documentation. Generated work is subject to verification and is not a substitute for independent security review.
 
-Unless explicitly stated otherwise, my projects should not be assumed to have undergone a formal independent security audit.
+Unless stated otherwise, my projects have not undergone a formal independent security audit.
