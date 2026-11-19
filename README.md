@@ -27,6 +27,16 @@ The experiments also document security limitations of hardware-wallet integratio
 
 Both tracks are experimental research, not official protocol releases or audited wallet implementations.
 
+## OpenPGP / Keycard Shell
+
+Contributed hardware-backed OpenPGP identity creation and signing to Keycard Shell through a three-PR integration:
+
+- [#225](https://github.com/keycard-tech/keycard-shell/pull/225) — OpenPGP v4 certification primitives for Keycard-derived identities (open).
+- [#226](https://github.com/keycard-tech/keycard-shell/pull/226) — Versioned identity request protocol (open).
+- [#227](https://github.com/keycard-tech/keycard-shell/pull/227) — Trusted identity creation, on-device review, QR transport, and message signing (**merged**).
+
+Also developing [gappgp-thunderbird](https://github.com/0xterricola/gappgp-thunderbird), an experimental Thunderbird integration for air-gapped OpenPGP signing with Keycard Shell.
+
 ## Open-source contributions
 
 Research findings have led to contributions across the Ethereum and Keycard ecosystems:
@@ -38,7 +48,7 @@ Research findings have led to contributions across the Ethereum and Keycard ecos
 
 ## Other interests
 
-OpenPGP and hardware-backed identity, embedded Linux, wallet SDKs, Logos ecosystem infrastructure, developer tooling, and privacy-preserving systems.
+Embedded Linux, wallet SDKs, Logos ecosystem infrastructure, developer tooling, and privacy-preserving systems.
 
 ## Engineering principles
 
