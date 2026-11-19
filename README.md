@@ -27,6 +27,15 @@ The experiments also document security limitations of hardware-wallet integratio
 
 Both tracks are experimental research, not official protocol releases or audited wallet implementations.
 
+#### Upstream contributions from kohaku-key
+
+Research findings have led to contributions across the Ethereum and Keycard ecosystems:
+
+- [Ethereum Kohaku #382](https://github.com/ethereum/kohaku/pull/382) — Privacy Pools V1 sparse deposits and explicit indices.
+- [Kohaku CLI #67](https://github.com/kassandraoftroy/kohaku-cli/pull/67), [#68](https://github.com/kassandraoftroy/kohaku-cli/pull/68), [#69](https://github.com/kassandraoftroy/kohaku-cli/pull/69) — External signing, Keycard integration, and EIP-7702 UserOperations.
+- [Keycard Go #20](https://github.com/keycard-tech/keycard-go/pull/20) — Merged legacy ECDSA signature-buffer fix.
+- [Keycard Shell #234](https://github.com/keycard-tech/keycard-shell/pull/234) — Experimental Privacy Pools hardware integration, closed following security-boundary review.
+
 ## OpenPGP / Keycard Shell
 
 Contributed hardware-backed OpenPGP identity creation and signing to Keycard Shell through a three-PR integration:
@@ -36,15 +45,6 @@ Contributed hardware-backed OpenPGP identity creation and signing to Keycard She
 - [#227](https://github.com/keycard-tech/keycard-shell/pull/227) — Trusted identity creation, on-device review, QR transport, and message signing (**merged**).
 
 Also developing [gappgp-thunderbird](https://github.com/0xterricola/gappgp-thunderbird), an experimental Thunderbird integration for air-gapped OpenPGP signing with Keycard Shell.
-
-## Open-source contributions
-
-Research findings have led to contributions across the Ethereum and Keycard ecosystems:
-
-- [Ethereum Kohaku #382](https://github.com/ethereum/kohaku/pull/382) — Privacy Pools V1 sparse deposits and explicit indices.
-- [Kohaku CLI #67](https://github.com/kassandraoftroy/kohaku-cli/pull/67), [#68](https://github.com/kassandraoftroy/kohaku-cli/pull/68), [#69](https://github.com/kassandraoftroy/kohaku-cli/pull/69) — External signing, Keycard integration, and EIP-7702 UserOperations.
-- [Keycard Go #20](https://github.com/keycard-tech/keycard-go/pull/20) — Merged legacy ECDSA signature-buffer fix.
-- [Keycard Shell #234](https://github.com/keycard-tech/keycard-shell/pull/234) — Experimental Privacy Pools hardware integration, closed following security-boundary review.
 
 ## Other interests
 
