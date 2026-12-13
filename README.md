@@ -11,6 +11,7 @@ I enjoy understanding how systems work, exploring their limitations, building ex
 - [Field Wallet](https://github.com/0xterricola/field-wallet) — Native C++20/Qt wallet for the Logos Execution Zone, integrated with Basecamp.
 - [LEZ Code](https://github.com/logos-blockchain/logos-execution-zone/issues/1197) — Proposed network-aware receive identifier using Bech32m encoding.
 - [LEZ FFI #1199](https://github.com/logos-blockchain/logos-execution-zone/pull/1199) and [LEZ Core #86](https://github.com/logos-blockchain/logos-execution-zone-module/pull/86) — Upstream contributions supporting first-credit transactions.
+- [Observer](https://github.com/0xterricola/observer) — Local-first sidecar for Logos node operators, providing node monitoring, mining and rewards diagnostics, authenticated client APIs, and scoped read-only access to Basecamp Chat.
 
 ### Keycard — Hardware Security
 
@@ -29,6 +30,7 @@ I enjoy understanding how systems work, exploring their limitations, building ex
 ### Social Web — Decentralized Social Infrastructure
 
 - [Waystone](https://github.com/0xterricola/waystone) — A playable interface for the social web, exploring controller-first navigation, Farcaster and Hypersnap interoperability, and network-aware identity. [Live demo](https://0xterricola.github.io/waystone/).
+- [Farcaster Wallet Client](https://github.com/0xterricola/farcaster-wallet-client) — Extended the official Farcaster client with external wallet support. **POIDH bounty winner.**
 
 ## Engineering principles
 
