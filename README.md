@@ -9,7 +9,7 @@ I enjoy understanding how systems work, exploring their limitations, building ex
 ### Logos — Wallets & Infrastructure
 
 - [Field Wallet](https://github.com/0xterricola/field-wallet) — Native C++20/Qt wallet for the Logos Execution Zone, integrated with Basecamp.
-- [LEZ Code](https://github.com/logos-blockchain/logos-execution-zone/issues/1197) — Proposed network-aware receive identifier using Bech32m encoding.
+- [LEZ Code](https://github.com/logos-blockchain/logos-execution-zone/issues/1197) — Proposed network-aware receive identifier using Bech32m encoding. [Proposal and community discussion](https://forum.logos.co/t/lez-code-a-unified-receive-identifier-for-the-logos-execution-zone/2953).
 - [LEZ FFI #1199](https://github.com/logos-blockchain/logos-execution-zone/pull/1199) and [LEZ Core #86](https://github.com/logos-blockchain/logos-execution-zone-module/pull/86) — Upstream contributions supporting first-credit transactions.
 - [Observer](https://github.com/0xterricola/observer) — Local-first sidecar for Logos node operators, providing node monitoring, mining and rewards diagnostics, authenticated client APIs, and scoped read-only access to Basecamp Chat.
 
@@ -17,6 +17,7 @@ I enjoy understanding how systems work, exploring their limitations, building ex
 
 - [Keycard Shell #227](https://github.com/keycard-tech/keycard-shell/pull/227) — Hardware-backed OpenPGP identity creation and message signing called gapPGP. **Merged.**
 - [GAPPGP Thunderbird](https://github.com/0xterricola/gappgp-thunderbird) — Experimental air-gapped OpenPGP integration.
+- [GapPGP Web](https://github.com/0xterricola/gappgp-web) — Browser-local companion for hardware-backed OpenPGP identity creation, public certificate management, and signing-key possession verification using Keycard Shell. [Live demo](https://0xterricola.github.io/gappgp-web/).
 
 ### Ethereum — Privacy Research
 
