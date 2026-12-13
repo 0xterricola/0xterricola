@@ -24,6 +24,11 @@ I enjoy understanding how systems work, exploring their limitations, building ex
 ### Tacit — Privacy Infrastructure
 
 - [Tacit #213](https://github.com/z0r0z/tacit/pull/213) — Stuck TAC bounty research, exploring verified-outpoint accumulators and provenance checkpoints for historical pool-exit authentication. Ongoing.
+- [Tacit #220](https://github.com/z0r0z/tacit/pull/220) — Fastbridge LP inventory source-history limit fix and collaborative cache-invalidation improvements, verified against 27 regression tests. Open PR.
+
+### Social Web — Decentralized Social Infrastructure
+
+- [Waystone](https://github.com/0xterricola/waystone) — A playable interface for the social web, exploring controller-first navigation, Farcaster and Hypersnap interoperability, and network-aware identity. [Live demo](https://0xterricola.github.io/waystone/).
 
 ## Engineering principles
 
