@@ -1,68 +1,41 @@
-# 0xterricola
+# terricola
 
-I build software around systems, hardware, cryptography, Ethereum, and decentralized infrastructure.
+Software engineer working across systems programming, hardware security, privacy, and decentralized infrastructure.
 
-A lot of my work starts with curiosity: understanding how something works, exploring its limitations, building experiments, and contributing what I learn back to open-source projects.
+My background includes professional C++ development, embedded systems engineering, and independent open-source contributions.
 
-## Featured research
+I enjoy understanding how systems work, exploring their limitations, building experiments, and contributing what I learn upstream.
 
-### [kohaku-key](https://github.com/0xterricola/kohaku-key)
+## Current work
 
-Independent research into hardware-backed Ethereum privacy protocols, cryptographic operations, and secure-element integration.
+### Logos — Wallets & Infrastructure
 
-**[RAILGUN](https://github.com/0xterricola/kohaku-key/tree/main/RAILGUN)**
+- [Field Wallet](https://github.com/0xterricola/field-wallet) — Native C++20/Qt wallet for the Logos Execution Zone, integrated with Basecamp.
+- [LEZ Code](https://github.com/logos-blockchain/logos-execution-zone/issues/1197) — Proposed network-aware receive identifier using Bech32m encoding.
+- [LEZ FFI #1199](https://github.com/logos-blockchain/logos-execution-zone/pull/1199) and [LEZ Core #86](https://github.com/logos-blockchain/logos-execution-zone-module/pull/86) — Upstream contributions supporting first-credit transactions.
 
-Exploring BabyJubJub, BN254, Poseidon, and hardware-assisted cryptography on JavaCard secure elements.
+### Keycard — Hardware Security
 
-- Native BabyJubJub scalar multiplication demonstrated on physical JCOP3 hardware.
-- PACE-GM point addition verified against 10/10 public vectors.
-- Published experimental JavaCard applets, CAPs, benchmarks, and verification tools.
-- Investigating JCOP4/4.5 compatibility and performance.
+- [Keycard Shell #227](https://github.com/keycard-tech/keycard-shell/pull/227) — Hardware-backed OpenPGP identity creation and message signing called gapPGP. **Merged.**
+- [GAPPGP Thunderbird](https://github.com/0xterricola/gappgp-thunderbird) — Experimental air-gapped OpenPGP integration.
 
-**[Privacy Pools V1](https://github.com/0xterricola/kohaku-key/tree/main/privacy-pools-v1)**
+### Ethereum — Privacy Research
 
-Research covering hardware-backed credential derivation, deterministic recovery, Keycard Shell QR integration, and Sepolia demonstrations.
-
-The experiments also document security limitations of hardware-wallet integration with zero-knowledge proving.
-
-Both tracks are experimental research, not official protocol releases or audited wallet implementations.
-
-#### Upstream contributions from kohaku-key
-
-Research findings have led to contributions across the Ethereum and Keycard ecosystems:
-
-- [Ethereum Kohaku #382](https://github.com/ethereum/kohaku/pull/382) — Privacy Pools V1 sparse deposits and explicit indices.
-- [Kohaku CLI #67](https://github.com/kassandraoftroy/kohaku-cli/pull/67), [#68](https://github.com/kassandraoftroy/kohaku-cli/pull/68), [#69](https://github.com/kassandraoftroy/kohaku-cli/pull/69) — External signing, Keycard integration, and EIP-7702 UserOperations.
-- [Keycard Go #20](https://github.com/keycard-tech/keycard-go/pull/20) — Merged legacy ECDSA signature-buffer fix.
-- [Keycard Shell #234](https://github.com/keycard-tech/keycard-shell/pull/234) — Experimental Privacy Pools hardware integration, closed following security-boundary review.
-
-## OpenPGP / Keycard Shell
-
-Contributed hardware-backed OpenPGP identity creation and signing to Keycard Shell through a three-PR integration:
-
-- [#225](https://github.com/keycard-tech/keycard-shell/pull/225) — OpenPGP v4 certification primitives for Keycard-derived identities (open).
-- [#226](https://github.com/keycard-tech/keycard-shell/pull/226) — Versioned identity request protocol (open).
-- [#227](https://github.com/keycard-tech/keycard-shell/pull/227) — Trusted identity creation, on-device review, QR transport, and message signing (**merged**).
-
-Also developing [gappgp-thunderbird](https://github.com/0xterricola/gappgp-thunderbird), an experimental Thunderbird integration for air-gapped OpenPGP signing with Keycard Shell.
-
-## Other interests
-
-Embedded Linux, wallet SDKs, Logos ecosystem infrastructure, developer tooling, and privacy-preserving systems.
+- [RAILGUN](https://github.com/0xterricola/kohaku-key/tree/main/RAILGUN) — Experimental BabyJubJub, BN254, Poseidon, and physical JCOP4 EdDSA signing research. Ongoing.
 
 ## Engineering principles
 
-I generally favor software that advances:
+- Censorship resistance
+- Open source and free software
+- Privacy
+- Security
+- Self-custody and individual sovereignty
 
-- **Censorship resistance**
-- **Open source and free software**
-- **Privacy**
-- **Security**
-- **Self-custody and user sovereignty**
+Influenced by the Ethereum Foundation's CROPS framework and applied independently across my work.
 
-These principles are influenced by the Ethereum Foundation's **CROPS** framework and applied independently across my work.
+## Development methodology
 
-## Security & development disclosures
+I use AI-assisted engineering extensively, combining requirements definition, architectural decisions, scoped implementation, code review, regression testing, physical hardware validation, and upstream maintainer collaboration.
 
 My account-wide policies are maintained in [0xterricola/.github](https://github.com/0xterricola/.github):
 
@@ -71,6 +44,4 @@ My account-wide policies are maintained in [0xterricola/.github](https://github.
 - [Privacy Principles](https://github.com/0xterricola/.github/blob/main/PRIVACY-PRINCIPLES.md)
 - [AI-Assisted Development](https://github.com/0xterricola/.github/blob/main/AI-ASSISTED-DEVELOPMENT.md)
 
-I use AI-assisted development extensively for implementation, research, testing, debugging, and documentation. Generated work is subject to verification and is not a substitute for independent security review.
-
-Unless stated otherwise, my projects have not undergone a formal independent security audit.
+Unless stated otherwise, my independent projects are experimental and have not undergone formal independent security audits.
