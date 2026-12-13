@@ -2,8 +2,6 @@
 
 Software engineer working across systems programming, hardware security, privacy, and decentralized infrastructure.
 
-My background includes professional C++ development, embedded systems engineering, and independent open-source contributions.
-
 I enjoy understanding how systems work, exploring their limitations, building experiments, and contributing what I learn upstream.
 
 ## Current work
@@ -22,6 +20,10 @@ I enjoy understanding how systems work, exploring their limitations, building ex
 ### Ethereum — Privacy Research
 
 - [RAILGUN](https://github.com/0xterricola/kohaku-key/tree/main/RAILGUN) — Experimental BabyJubJub, BN254, Poseidon, and physical JCOP4 EdDSA signing research. Ongoing.
+
+### Tacit — Privacy Infrastructure
+
+- [Tacit #213](https://github.com/z0r0z/tacit/pull/213) — Stuck TAC bounty research, exploring verified-outpoint accumulators and provenance checkpoints for historical pool-exit authentication. Ongoing.
 
 ## Engineering principles
 
