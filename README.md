@@ -9,9 +9,23 @@ I enjoy understanding how systems work, exploring their limitations, building ex
 ### Logos — Wallets & Infrastructure
 
 - [Field Wallet](https://github.com/0xterricola/field-wallet) — Native C++20/Qt wallet for the Logos Execution Zone, integrated with Basecamp.
-- [LEZ Code](https://github.com/logos-blockchain/logos-execution-zone/issues/1197) — Proposed network-aware receive identifier using Bech32m encoding. [Proposal and community discussion](https://forum.logos.co/t/lez-code-a-unified-receive-identifier-for-the-logos-execution-zone/2953).
-- [LEZ FFI #1199](https://github.com/logos-blockchain/logos-execution-zone/pull/1199) and [LEZ Core #86](https://github.com/logos-blockchain/logos-execution-zone-module/pull/86) — Upstream contributions supporting first-credit transactions.
+- [LEZ Code](https://github.com/logos-blockchain/logos-execution-zone/issues/1197) — Proposed network-aware receive identifier using Bech32m encoding. [Forum discussion](https://forum.logos.co/t/lez-code-a-unified-receive-identifier-for-the-logos-execution-zone/2953).
 - [Observer](https://github.com/0xterricola/observer) — Local-first sidecar for Logos node operators, providing node monitoring, mining and rewards diagnostics, authenticated client APIs, and scoped read-only access to Basecamp Chat.
+
+#### Upstream contributions
+
+Contributions to the Logos Execution Zone Rust wallet, FFI and native C++ Core module, driven by wallet integration testing and ecosystem collaboration.
+
+| Contribution | Rust / FFI | LEZ Core |
+|---|---|---|
+| First-credit transfers | [#1199](https://github.com/logos-blockchain/logos-execution-zone/pull/1199) (Merged) | [#86](https://github.com/logos-blockchain/logos-execution-zone-module/pull/86) |
+| LEZ Code reference implementation | [#1208](https://github.com/logos-blockchain/logos-execution-zone/pull/1208) (Draft) | [#91](https://github.com/logos-blockchain/logos-execution-zone-module/pull/91) (Draft) |
+| Remote transaction and receipt lookups | [#1221](https://github.com/logos-blockchain/logos-execution-zone/pull/1221) | [#97](https://github.com/logos-blockchain/logos-execution-zone-module/pull/97) |
+| Remote chain discovery and structural validation | [#1223](https://github.com/logos-blockchain/logos-execution-zone/pull/1223) | [#98](https://github.com/logos-blockchain/logos-execution-zone-module/pull/98) |
+| Private credit and block-range integrity | [#1220](https://github.com/logos-blockchain/logos-execution-zone/pull/1220) | — |
+| Private fee error propagation | [#1225](https://github.com/logos-blockchain/logos-execution-zone/pull/1225) | — |
+
+[All upstream LEZ contributions](https://github.com/pulls?q=is%3Apr+author%3A0xterricola+org%3Alogos-blockchain)
 
 ### Keycard — Hardware Security
 
