@@ -11,6 +11,7 @@ I enjoy understanding how systems work, exploring their limitations, building ex
 - [Field Wallet](https://github.com/0xterricola/field-wallet) — Native C++20/Qt wallet for the Logos Execution Zone, integrated with Basecamp.
 - [LEZ Code](https://github.com/logos-blockchain/logos-execution-zone/issues/1197) — Proposed network-aware receive identifier using Bech32m encoding. [Forum discussion](https://forum.logos.co/t/lez-code-a-unified-receive-identifier-for-the-logos-execution-zone/2953).
 - [Observer](https://github.com/0xterricola/observer) — Local-first sidecar for Logos node operators, providing node monitoring, mining and rewards diagnostics, authenticated client APIs, and scoped read-only access to Basecamp Chat.
+- [Logos Delivery — Yamux interoperability research](https://github.com/0xterricola/yamux-window-update-regression) — Deterministic reproduction of post-closure Yamux WindowUpdate emission, read-state guard validation, and browser-native WSS messaging interoperability with Logos Delivery. Findings shared upstream.
 
 #### Upstream contributions
 
