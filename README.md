@@ -45,6 +45,7 @@ Contributions to the Logos Execution Zone Rust wallet, FFI and native C++ Core m
 ### Social Web — Decentralized Social Infrastructure
 
 - [Waystone](https://github.com/0xterricola/waystone) — A playable interface for the social web, exploring controller-first navigation, Farcaster and Hypersnap interoperability, and network-aware identity. [Live demo](https://0xterricola.github.io/waystone/).
+- [Farcaster Session Signer](https://github.com/0xterricola/farcaster-session-signer) — Browser-native ephemeral Ed25519 session signing, scoped authorization research (FIP-266), and post-quantum ML-DSA-44 interoperability research (FIP-285). Independent reference implementation for backend-free Farcaster clients. [Live demos](https://0xterricola.github.io/farcaster-session-signer/).
 - [Farcaster Wallet Client](https://github.com/0xterricola/farcaster-wallet-client) — Extended the official Farcaster client with external wallet support. **POIDH bounty winner.**
 
 ## Engineering principles
