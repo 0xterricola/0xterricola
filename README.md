@@ -29,14 +29,14 @@ Contributions to the Logos Execution Zone Rust wallet, FFI and native C++ Core m
 | **Remote transaction and receipt lookups** | [#1221](https://github.com/logos-blockchain/logos-execution-zone/pull/1221) | [#97](https://github.com/logos-blockchain/logos-execution-zone-module/pull/97) |
 | **Remote chain discovery and structural validation** | [#1223](https://github.com/logos-blockchain/logos-execution-zone/pull/1223) | [#98](https://github.com/logos-blockchain/logos-execution-zone-module/pull/98) |
 | **Private credit and block-range integrity** | [#1220](https://github.com/logos-blockchain/logos-execution-zone/pull/1220) | — |
-| **Private fee error propagation** | [#1225](https://github.com/logos-blockchain/logos-execution-zone/pull/1225) · Open | — |
+| **Private fee error propagation** | [#1225](https://github.com/logos-blockchain/logos-execution-zone/pull/1225) | — |
 
 [All upstream LEZ contributions](https://github.com/pulls?q=is%3Apr+author%3A0xterricola+org%3Alogos-blockchain)
 
 #### Logos Blockchain wallet contributions
 
-- **[Leader voucher selection and recovery (#4502)](https://github.com/logos-blockchain/logos-blockchain/pull/4502)**: Excludes already-consumed vouchers from claim selection and reconciles stored inventory during recovery. Open PR.
-- **[Leader voucher reconciliation at finalization (#4503)](https://github.com/logos-blockchain/logos-blockchain/pull/4503)**: Extends reconciliation to normal wallet operation as blocks finalize. Open PR; depends on #4502.
+- **[Leader voucher selection and recovery (#4502)](https://github.com/logos-blockchain/logos-blockchain/pull/4502)**: Excludes already-consumed vouchers from claim selection and reconciles stored inventory during recovery.
+- **[Leader voucher reconciliation at finalization (#4503)](https://github.com/logos-blockchain/logos-blockchain/pull/4503)**: Extends reconciliation to normal wallet operation as blocks finalize. Depends on #4502.
 
 ### Keycard — Hardware Security
 
@@ -58,7 +58,7 @@ Contributions to the Logos Execution Zone Rust wallet, FFI and native C++ Core m
 - **[Tacit #213](https://github.com/z0r0z/tacit/pull/213)**\
   Stuck TAC bounty research, exploring verified-outpoint accumulators and provenance checkpoints for historical pool-exit authentication. Ongoing.
 - **[Tacit #220](https://github.com/z0r0z/tacit/pull/220)**\
-  Fastbridge LP inventory source-history limit fix and collaborative cache-invalidation improvements, verified against 27 regression tests. Open PR.
+  Fastbridge LP inventory source-history limit fix and collaborative cache-invalidation improvements, verified against 27 regression tests.
 
 ### Social Web — Decentralized Social Infrastructure
 
