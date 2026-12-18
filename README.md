@@ -30,6 +30,7 @@ Contributions to the Logos Execution Zone Rust wallet, FFI and native C++ Core m
 | **Remote chain discovery and structural validation** | [#1223](https://github.com/logos-blockchain/logos-execution-zone/pull/1223) | [#98](https://github.com/logos-blockchain/logos-execution-zone-module/pull/98) |
 | **Private credit and block-range integrity** | [#1220](https://github.com/logos-blockchain/logos-execution-zone/pull/1220) | — |
 | **Private fee error propagation** | [#1225](https://github.com/logos-blockchain/logos-execution-zone/pull/1225) | — |
+| Signing-free public transaction simulation | [#1232](https://github.com/logos-blockchain/logos-execution-zone/pull/1232) | — |
 
 [All upstream LEZ contributions](https://github.com/pulls?q=is%3Apr+author%3A0xterricola+org%3Alogos-blockchain)
 
