@@ -18,9 +18,9 @@ Independent software engineer exploring how systems work, investigating their li
 - **[Observer](https://github.com/0xterricola/observer)**\
   Local-first sidecar for Logos node operators, providing node monitoring, mining and rewards diagnostics, authenticated client APIs, and scoped read-only access to Basecamp Chat.
 
-### Upstream contributions
+#### Upstream contributions
 
-#### Logos Execution Zone
+##### Logos Execution Zone
 
 Contributions to the Rust wallet, FFI, and native C++ Core module, driven by wallet integration testing and ecosystem collaboration.
 
@@ -34,7 +34,7 @@ Contributions to the Rust wallet, FFI, and native C++ Core module, driven by wal
 | **Private fee error propagation** | [#1225](https://github.com/logos-blockchain/logos-execution-zone/pull/1225) | — |
 | **Signing-free public transaction simulation** | [#1232](https://github.com/logos-blockchain/logos-execution-zone/pull/1232) | — |
 
-#### Logos Blockchain
+##### Logos Blockchain
 
 | Contribution | PR | Scope |
 |---|---|---|
