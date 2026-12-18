@@ -18,11 +18,13 @@ Independent software engineer exploring how systems work, investigating their li
 - **[Observer](https://github.com/0xterricola/observer)**\
   Local-first sidecar for Logos node operators, providing node monitoring, mining and rewards diagnostics, authenticated client APIs, and scoped read-only access to Basecamp Chat.
 
-#### Upstream contributions
+### Upstream contributions
 
-Contributions to the Logos Execution Zone Rust wallet, FFI and native C++ Core module, driven by wallet integration testing and ecosystem collaboration.
+#### Logos Execution Zone
 
-| Contribution | Rust / FFI | LEZ Core |
+Contributions to the Rust wallet, FFI, and native C++ Core module, driven by wallet integration testing and ecosystem collaboration.
+
+| Contribution | LEZ (Rust) | LEZ Core (C++) |
 |---|---|---|
 | **First-credit transfers** | [#1199](https://github.com/logos-blockchain/logos-execution-zone/pull/1199) · Merged | [#86](https://github.com/logos-blockchain/logos-execution-zone-module/pull/86) |
 | **LEZ Code reference implementation** | [#1208](https://github.com/logos-blockchain/logos-execution-zone/pull/1208) · Draft | [#91](https://github.com/logos-blockchain/logos-execution-zone-module/pull/91) · Draft |
@@ -30,14 +32,16 @@ Contributions to the Logos Execution Zone Rust wallet, FFI and native C++ Core m
 | **Remote chain discovery and structural validation** | [#1223](https://github.com/logos-blockchain/logos-execution-zone/pull/1223) | [#98](https://github.com/logos-blockchain/logos-execution-zone-module/pull/98) |
 | **Private credit and block-range integrity** | [#1220](https://github.com/logos-blockchain/logos-execution-zone/pull/1220) | — |
 | **Private fee error propagation** | [#1225](https://github.com/logos-blockchain/logos-execution-zone/pull/1225) | — |
-| Signing-free public transaction simulation | [#1232](https://github.com/logos-blockchain/logos-execution-zone/pull/1232) | — |
+| **Signing-free public transaction simulation** | [#1232](https://github.com/logos-blockchain/logos-execution-zone/pull/1232) | — |
 
-[All upstream LEZ contributions](https://github.com/pulls?q=is%3Apr+author%3A0xterricola+org%3Alogos-blockchain)
+#### Logos Blockchain
 
-#### Logos Blockchain wallet contributions
+| Contribution | PR | Scope |
+|---|---|---|
+| **Leader voucher selection and recovery** | [#4502](https://github.com/logos-blockchain/logos-blockchain/pull/4502) | Excludes consumed vouchers from claim selection and reconciles stored inventory during recovery. |
+| **Leader voucher reconciliation at finalization** | [#4503](https://github.com/logos-blockchain/logos-blockchain/pull/4503) | Reconciles voucher inventory during block finalization. Depends on #4502. |
 
-- **[Leader voucher selection and recovery (#4502)](https://github.com/logos-blockchain/logos-blockchain/pull/4502)**: Excludes already-consumed vouchers from claim selection and reconciles stored inventory during recovery.
-- **[Leader voucher reconciliation at finalization (#4503)](https://github.com/logos-blockchain/logos-blockchain/pull/4503)**: Extends reconciliation to normal wallet operation as blocks finalize. Depends on #4502.
+[All upstream Logos contributions](https://github.com/pulls?q=is%3Apr+author%3A0xterricola+org%3Alogos-blockchain)
 
 ### Keycard — Hardware Security
 
