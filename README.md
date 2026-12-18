@@ -17,8 +17,6 @@ Independent software engineer exploring how systems work, investigating their li
   [Forum discussion](https://forum.logos.co/t/lez-code-a-unified-receive-identifier-for-the-logos-execution-zone/2953).
 - **[Observer](https://github.com/0xterricola/observer)**\
   Local-first sidecar for Logos node operators, providing node monitoring, mining and rewards diagnostics, authenticated client APIs, and scoped read-only access to Basecamp Chat.
-- **[Logos Delivery — Yamux interoperability research](https://github.com/0xterricola/yamux-window-update-regression)**\
-  Deterministic reproduction of post-closure Yamux WindowUpdate emission, read-state guard validation, and browser-native WSS messaging interoperability with Logos Delivery. Findings shared upstream.
 
 #### Upstream contributions
 
@@ -31,9 +29,14 @@ Contributions to the Logos Execution Zone Rust wallet, FFI and native C++ Core m
 | **Remote transaction and receipt lookups** | [#1221](https://github.com/logos-blockchain/logos-execution-zone/pull/1221) | [#97](https://github.com/logos-blockchain/logos-execution-zone-module/pull/97) |
 | **Remote chain discovery and structural validation** | [#1223](https://github.com/logos-blockchain/logos-execution-zone/pull/1223) | [#98](https://github.com/logos-blockchain/logos-execution-zone-module/pull/98) |
 | **Private credit and block-range integrity** | [#1220](https://github.com/logos-blockchain/logos-execution-zone/pull/1220) | — |
-| **Private fee error propagation** | [#1225](https://github.com/logos-blockchain/logos-execution-zone/pull/1225) | — |
+| **Private fee error propagation** | [#1225](https://github.com/logos-blockchain/logos-execution-zone/pull/1225) · Open | — |
 
 [All upstream LEZ contributions](https://github.com/pulls?q=is%3Apr+author%3A0xterricola+org%3Alogos-blockchain)
+
+#### Logos Blockchain wallet contributions
+
+- **[Leader voucher selection and recovery (#4502)](https://github.com/logos-blockchain/logos-blockchain/pull/4502)**: Excludes already-consumed vouchers from claim selection and reconciles stored inventory during recovery. Open PR.
+- **[Leader voucher reconciliation at finalization (#4503)](https://github.com/logos-blockchain/logos-blockchain/pull/4503)**: Extends reconciliation to normal wallet operation as blocks finalize. Open PR; depends on #4502.
 
 ### Keycard — Hardware Security
 
